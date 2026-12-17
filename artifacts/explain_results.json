@@ -1,0 +1,131 @@
+{
+  "importance": {
+    "Response time": {
+      "rmse_increase": 0.050864455542293095,
+      "qwk_drop": 0.11476076672792053,
+      "auc_dissat_drop": 0.07003762743899689
+    },
+    "Time of report (hour/day)": {
+      "rmse_increase": 0.005322770784149222,
+      "qwk_drop": 0.009466562874632989,
+      "auc_dissat_drop": 0.009475233683525985
+    },
+    "Order / price info": {
+      "rmse_increase": 0.00991336929774452,
+      "qwk_drop": 0.026237802416554972,
+      "auc_dissat_drop": 0.014683217707348928
+    },
+    "Channel": {
+      "rmse_increase": 0.0010689105764894642,
+      "qwk_drop": 0.0027752551777322867,
+      "auc_dissat_drop": 0.0017102193627432927
+    },
+    "Category": {
+      "rmse_increase": 0.0014354817962967115,
+      "qwk_drop": 0.0030214331415381692,
+      "auc_dissat_drop": 0.0018021588356010865
+    },
+    "Sub-category": {
+      "rmse_increase": 0.027652536394915606,
+      "qwk_drop": 0.044752893609217415,
+      "auc_dissat_drop": 0.03889796992805017
+    },
+    "Product category": {
+      "rmse_increase": 7.764679480789145e-05,
+      "qwk_drop": -0.0007008771984321852,
+      "auc_dissat_drop": 7.306768632253657e-06
+    },
+    "Agent tenure": {
+      "rmse_increase": 0.00036092055485744307,
+      "qwk_drop": 0.0024292123896942908,
+      "auc_dissat_drop": 0.0003222478523664529
+    },
+    "Agent shift": {
+      "rmse_increase": 0.000645914417710817,
+      "qwk_drop": 0.0035867752216428204,
+      "auc_dissat_drop": 0.0005588952165826999
+    },
+    "Supervisor": {
+      "rmse_increase": 0.002406492487889563,
+      "qwk_drop": 0.007891217547386383,
+      "auc_dissat_drop": 0.0022103217058933033
+    },
+    "Manager": {
+      "rmse_increase": 0.0008791406128316007,
+      "qwk_drop": 0.0014634317985522394,
+      "auc_dissat_drop": 0.0013831083961546309
+    },
+    "Agent": {
+      "rmse_increase": 0.03121364062287661,
+      "qwk_drop": 0.04998595970042826,
+      "auc_dissat_drop": 0.0478531891141728
+    },
+    "Customer city": {
+      "rmse_increase": 0.0005766111931290544,
+      "qwk_drop": 0.002691333692852201,
+      "auc_dissat_drop": 0.0006228173448169505
+    }
+  },
+  "pdp": [
+    {
+      "minutes": 0,
+      "expected_csat": 4.617063501808729,
+      "p_dissatisfied": 0.060814682719755674
+    },
+    {
+      "minutes": 1,
+      "expected_csat": 4.553961657081694,
+      "p_dissatisfied": 0.07432278662413686
+    },
+    {
+      "minutes": 2,
+      "expected_csat": 4.509048175076192,
+      "p_dissatisfied": 0.08413123761679674
+    },
+    {
+      "minutes": 5,
+      "expected_csat": 4.417847125302896,
+      "p_dissatisfied": 0.10440303040668797
+    },
+    {
+      "minutes": 10,
+      "expected_csat": 4.323705772637266,
+      "p_dissatisfied": 0.12572613027618987
+    },
+    {
+      "minutes": 30,
+      "expected_csat": 4.1447900173111485,
+      "p_dissatisfied": 0.16705216277682974
+    },
+    {
+      "minutes": 60,
+      "expected_csat": 4.028504473868415,
+      "p_dissatisfied": 0.1943609358150336
+    },
+    {
+      "minutes": 120,
+      "expected_csat": 4.018064504780895,
+      "p_dissatisfied": 0.1956663069377683
+    },
+    {
+      "minutes": 240,
+      "expected_csat": 3.959237344269337,
+      "p_dissatisfied": 0.20959083614931528
+    },
+    {
+      "minutes": 480,
+      "expected_csat": 3.8997548753137306,
+      "p_dissatisfied": 0.22369394781314264
+    },
+    {
+      "minutes": 1440,
+      "expected_csat": 3.8044097152703906,
+      "p_dissatisfied": 0.246321121482339
+    },
+    {
+      "minutes": 2880,
+      "expected_csat": 3.529549154327288,
+      "p_dissatisfied": 0.3235384792117975
+    }
+  ]
+}
